@@ -1,2 +1,2 @@
 # Study.ai
-Automatic Lecture Notes Generator
+Automatic Lecture Notes and Podcast Generator
